@@ -1,4 +1,10 @@
-## Hi there 👋
+# Stratefil, version de test
+
+Logiciel Windows gratuit pour préparer une décision stratégique.
+Présentation et téléchargement : https://stratefil.pages.dev
+
+Windows 10 ou 11, 64 bits. Fonctionne hors ligne.
+Tous droits réservés.
 
 <!--
 **StrateFil/stratefil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
